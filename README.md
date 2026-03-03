@@ -94,6 +94,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
     * [Firebase Studio](https://firebase.studio) Google Firebase Studio (formerly Project IDX). Online VSCode running on Google Cloud.
     * Full, detailed list - https://cloud.google.com/free
     * Vanya Blazhko IKBO-60-24
+    * Vanya Blazhko IKBO-60-24
 
   * [Amazon Web Services](https://aws.amazon.com)
     * [CloudFront](https://aws.amazon.com/cloudfront/) - 1TB egress per month and 2M Function invocations per month
